@@ -58,6 +58,14 @@ export function SunshineFooter() {
           </div>
         </div>
       </div>
+      <div className='mx-auto mt-6 max-w-6xl border-t border-white/20 pt-4'>
+        <Link
+          href='/modern-slavery-statement'
+          className='text-sm font-semibold text-white underline underline-offset-4 hover:text-[#FFD159]'
+        >
+          Modern Slavery and Human Trafficking Statement
+        </Link>
+      </div>
     </footer>
   )
 }
